@@ -1,0 +1,11 @@
+key: value
+name: deepak
+courses:
+  - Devops
+  - AWS
+  - Python
+  - Gen AI
+info: 
+ name: deepak
+ age: 22
+
