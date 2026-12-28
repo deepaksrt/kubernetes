@@ -1,0 +1,13 @@
+
+apiVersion: edulearning.com/v1
+kind: DevOpsBatch
+
+metadata:
+  name: lakshya
+
+spec:
+  name: DevOps-zero to hero lakshya 3.0
+  duration: 6 months - 1 JAN 2027
+  platform: edulearning.com
+  mode: Live or recorded
+

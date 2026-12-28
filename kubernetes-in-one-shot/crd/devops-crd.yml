@@ -1,0 +1,49 @@
+
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  name: devopsbatches.edulearning.com
+
+spec:
+  group: edulearning.com
+
+  names:
+    plural: devopsbatches
+    singular: devopsbatch
+    kind: DevOpsBatch
+    shortNames:
+      - arjun
+      - lakshya
+      - aws
+
+  scope: Namespaced
+
+  versions:
+    - name: v1
+      served: true
+      storage: true
+
+      schema:
+        openAPIV3Schema:
+          type: object
+          properties:
+            spec:
+              type: object
+              properties:
+                name:
+                  type: string
+                  description: "This is the name of Kubernetes Batch"
+
+                duration:
+                  type: string
+                  description: "Duration of Kubernetes"
+
+                mode:
+                  type: string
+                  description: "Live or recorded"
+
+                platform:
+                  type: string
+                  description: "Learning platform"
+
+
